@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0289AEA010C07A7D8C7EEC50 /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177A93B9234D2B4FAF026F2E /* CloudSync.swift */; };
+		0A98B110DACA4042552387BF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 525DE469B821579C5D6E5740 /* SettingsView.swift */; };
+		0F564DAA358492623D157760 /* ProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6719AF59EF5AF4C77542A4E1 /* ProfilesView.swift */; };
+		36F1E44E3CFCEADB43BD9FD7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1364714BD38D3BC32165A5BD /* PrivacyInfo.xcprivacy */; };
+		401C9EBD777711FA9587DE22 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9995760DC5CB12547CB60D64 /* Store.swift */; };
+		57C999D1FF8E98D462C09000 /* HotTake.storekit in Resources */ = {isa = PBXBuildFile; fileRef = E697FF4075AC58A344B44FD4 /* HotTake.storekit */; };
+		5E58FA2F62401036B8C357E8 /* HotTakeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64809D023C058938865C7BCA /* HotTakeTests.swift */; };
+		62E5B0B986A84365D77174A2 /* RoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3AB3E3E25C1356B86AC3FC8 /* RoundView.swift */; };
+		6D2291719C7E31E7F4640475 /* statements.json in Resources */ = {isa = PBXBuildFile; fileRef = 062F2C5C7BFF1DD1324EB830 /* statements.json */; };
+		6E9A1A7EE125120C8BB019A0 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E78CD39ED27E65ADDDD42B /* GameController.swift */; };
+		74F432DD43CE973573175CCE /* AccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD58B8C5A9D012B965687D4 /* AccountManager.swift */; };
+		764713BC0F14C05B511FC57D /* CustomStatementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D87BDD45DDB53A53036B0831 /* CustomStatementsView.swift */; };
+		77F128FCF069F68FDF2BE73A /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8375046004D8605E57E106B7 /* AppModel.swift */; };
+		8A2F3DECB076C52072D63110 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CB8566264877259E185CEB /* Design.swift */; };
+		8A4F0764E820EE7C9CBF59E7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DD495681D8530A019F0A0E /* OnboardingView.swift */; };
+		91110F6DC0D346741A5560F7 /* RevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4597B12ABC04F179890A4BD3 /* RevealView.swift */; };
+		97A2887CBFFD68411DD3A444 /* Decks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5931B75C07D1F27C63B3C944 /* Decks.swift */; };
+		A18DA7DA727FD199A9ACC983 /* GameLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1CFE9AF868BB597F4D35880 /* GameLogic.swift */; };
+		AB9A398EA7BAFB6CF3576A4F /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEAC8EBA218A153A5D8EB45B /* SetupView.swift */; };
+		B148EC234984374884D394E3 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D14378C1ABC4C69AAF0CE2A7 /* PaywallView.swift */; };
+		B951FB0F4637B9AF2BC44099 /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE0936F9D8A747273087F5F /* ColorHex.swift */; };
+		C0F45911BC98CD602BF19753 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56371B3F7E61F98D56113C0B /* HomeView.swift */; };
+		CF100DF00EDD8C02128DB94B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC320DBDDECC5B30E2BCBFFF /* RootView.swift */; };
+		D96EEE22A91A475FA960FB45 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5CB3FA395A1E30325C3088A /* Models.swift */; };
+		DD86954DDF01270A20C93E14 /* HotTakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F7456AB85DB9ED1FDA8D1F /* HotTakeApp.swift */; };
+		E53F4AC0B6253E02EF9BC0BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A6A107D169101FA4D948DC3 /* Assets.xcassets */; };
+		EBA67FBEDB09BC990D31911E /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BF5E5DCF6CAEDAAA64DCF5 /* Components.swift */; };
+		FE51819BFBA610055F4EBACC /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59133B838CA9BBF247178278 /* SummaryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BCBAB97C11D95C46864B9615 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96ED3A3543985524C11D8A46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 598081997F312EBCBC3778E1;
+			remoteInfo = HotTake;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		062F2C5C7BFF1DD1324EB830 /* statements.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = statements.json; sourceTree = "<group>"; };
+		1364714BD38D3BC32165A5BD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		177A93B9234D2B4FAF026F2E /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		19CB8566264877259E185CEB /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		1A6A107D169101FA4D948DC3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		21BF5E5DCF6CAEDAAA64DCF5 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		29E28ABB80DD04A1CB6A9AD6 /* HotTakeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HotTakeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2DD58B8C5A9D012B965687D4 /* AccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManager.swift; sourceTree = "<group>"; };
+		320C4315E84137B0151051C5 /* HotTake.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HotTake.entitlements; sourceTree = "<group>"; };
+		4597B12ABC04F179890A4BD3 /* RevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevealView.swift; sourceTree = "<group>"; };
+		525DE469B821579C5D6E5740 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		56371B3F7E61F98D56113C0B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		59133B838CA9BBF247178278 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		5931B75C07D1F27C63B3C944 /* Decks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Decks.swift; sourceTree = "<group>"; };
+		5FE0936F9D8A747273087F5F /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		64809D023C058938865C7BCA /* HotTakeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotTakeTests.swift; sourceTree = "<group>"; };
+		6719AF59EF5AF4C77542A4E1 /* ProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesView.swift; sourceTree = "<group>"; };
+		8375046004D8605E57E106B7 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		87DD495681D8530A019F0A0E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		9995760DC5CB12547CB60D64 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		A5CB3FA395A1E30325C3088A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		ACB5E7522A6AD37DA41EC78D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B1CFE9AF868BB597F4D35880 /* GameLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogic.swift; sourceTree = "<group>"; };
+		B4E78CD39ED27E65ADDDD42B /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
+		CC320DBDDECC5B30E2BCBFFF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D14378C1ABC4C69AAF0CE2A7 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		D3AB3E3E25C1356B86AC3FC8 /* RoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundView.swift; sourceTree = "<group>"; };
+		D87BDD45DDB53A53036B0831 /* CustomStatementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomStatementsView.swift; sourceTree = "<group>"; };
+		DB2FA618038098582C0B9639 /* HotTake.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HotTake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0F7456AB85DB9ED1FDA8D1F /* HotTakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotTakeApp.swift; sourceTree = "<group>"; };
+		E697FF4075AC58A344B44FD4 /* HotTake.storekit */ = {isa = PBXFileReference; path = HotTake.storekit; sourceTree = "<group>"; };
+		FEAC8EBA218A153A5D8EB45B /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00DBDE62E41A8F707CEB6F9C /* HotTakeTests */ = {
+			isa = PBXGroup;
+			children = (
+				64809D023C058938865C7BCA /* HotTakeTests.swift */,
+			);
+			path = HotTakeTests;
+			sourceTree = "<group>";
+		};
+		42D77A506E17D34CC56E89C5 /* HotTake */ = {
+			isa = PBXGroup;
+			children = (
+				5DBDA62F739C330C0904B4A1 /* Resources */,
+				2DD58B8C5A9D012B965687D4 /* AccountManager.swift */,
+				8375046004D8605E57E106B7 /* AppModel.swift */,
+				1A6A107D169101FA4D948DC3 /* Assets.xcassets */,
+				177A93B9234D2B4FAF026F2E /* CloudSync.swift */,
+				21BF5E5DCF6CAEDAAA64DCF5 /* Components.swift */,
+				D87BDD45DDB53A53036B0831 /* CustomStatementsView.swift */,
+				5931B75C07D1F27C63B3C944 /* Decks.swift */,
+				19CB8566264877259E185CEB /* Design.swift */,
+				B4E78CD39ED27E65ADDDD42B /* GameController.swift */,
+				B1CFE9AF868BB597F4D35880 /* GameLogic.swift */,
+				56371B3F7E61F98D56113C0B /* HomeView.swift */,
+				320C4315E84137B0151051C5 /* HotTake.entitlements */,
+				E0F7456AB85DB9ED1FDA8D1F /* HotTakeApp.swift */,
+				ACB5E7522A6AD37DA41EC78D /* Info.plist */,
+				A5CB3FA395A1E30325C3088A /* Models.swift */,
+				87DD495681D8530A019F0A0E /* OnboardingView.swift */,
+				D14378C1ABC4C69AAF0CE2A7 /* PaywallView.swift */,
+				1364714BD38D3BC32165A5BD /* PrivacyInfo.xcprivacy */,
+				6719AF59EF5AF4C77542A4E1 /* ProfilesView.swift */,
+				4597B12ABC04F179890A4BD3 /* RevealView.swift */,
+				CC320DBDDECC5B30E2BCBFFF /* RootView.swift */,
+				D3AB3E3E25C1356B86AC3FC8 /* RoundView.swift */,
+				525DE469B821579C5D6E5740 /* SettingsView.swift */,
+				FEAC8EBA218A153A5D8EB45B /* SetupView.swift */,
+				9995760DC5CB12547CB60D64 /* Store.swift */,
+				59133B838CA9BBF247178278 /* SummaryView.swift */,
+			);
+			path = HotTake;
+			sourceTree = "<group>";
+		};
+		45748D234B95FE71317CAD00 = {
+			isa = PBXGroup;
+			children = (
+				42D77A506E17D34CC56E89C5 /* HotTake */,
+				00DBDE62E41A8F707CEB6F9C /* HotTakeTests */,
+				AE4623EBDA81A00A695D38A8 /* Shared */,
+				E697FF4075AC58A344B44FD4 /* HotTake.storekit */,
+				E0C9B139BB5D8AC8D77703CD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5DBDA62F739C330C0904B4A1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				062F2C5C7BFF1DD1324EB830 /* statements.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AE4623EBDA81A00A695D38A8 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5FE0936F9D8A747273087F5F /* ColorHex.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E0C9B139BB5D8AC8D77703CD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB2FA618038098582C0B9639 /* HotTake.app */,
+				29E28ABB80DD04A1CB6A9AD6 /* HotTakeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1495AA813A0D78A067781CFE /* HotTakeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E64AC417AE3D22C969E53ADA /* Build configuration list for PBXNativeTarget "HotTakeTests" */;
+			buildPhases = (
+				ED489515028002F1EB433BC0 /* Sources */,
+				0DAD9C075CDB02E0A8141C1E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1CA50703AAC63C6B0B73C7D /* PBXTargetDependency */,
+			);
+			name = HotTakeTests;
+			packageProductDependencies = (
+			);
+			productName = HotTakeTests;
+			productReference = 29E28ABB80DD04A1CB6A9AD6 /* HotTakeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		598081997F312EBCBC3778E1 /* HotTake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 30FAC62FB2259BE06AEBB2C6 /* Build configuration list for PBXNativeTarget "HotTake" */;
+			buildPhases = (
+				447191C206904C8AD24EB980 /* Sources */,
+				E0CB44B68A5291D8D7290FDB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HotTake;
+			packageProductDependencies = (
+			);
+			productName = HotTake;
+			productReference = DB2FA618038098582C0B9639 /* HotTake.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96ED3A3543985524C11D8A46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1495AA813A0D78A067781CFE = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					598081997F312EBCBC3778E1 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FF0F55A9D1D9082972F41F04 /* Build configuration list for PBXProject "HotTake" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 45748D234B95FE71317CAD00;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E0C9B139BB5D8AC8D77703CD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				598081997F312EBCBC3778E1 /* HotTake */,
+				1495AA813A0D78A067781CFE /* HotTakeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0DAD9C075CDB02E0A8141C1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57C999D1FF8E98D462C09000 /* HotTake.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0CB44B68A5291D8D7290FDB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E53F4AC0B6253E02EF9BC0BC /* Assets.xcassets in Resources */,
+				36F1E44E3CFCEADB43BD9FD7 /* PrivacyInfo.xcprivacy in Resources */,
+				6D2291719C7E31E7F4640475 /* statements.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		447191C206904C8AD24EB980 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74F432DD43CE973573175CCE /* AccountManager.swift in Sources */,
+				77F128FCF069F68FDF2BE73A /* AppModel.swift in Sources */,
+				0289AEA010C07A7D8C7EEC50 /* CloudSync.swift in Sources */,
+				B951FB0F4637B9AF2BC44099 /* ColorHex.swift in Sources */,
+				EBA67FBEDB09BC990D31911E /* Components.swift in Sources */,
+				764713BC0F14C05B511FC57D /* CustomStatementsView.swift in Sources */,
+				97A2887CBFFD68411DD3A444 /* Decks.swift in Sources */,
+				8A2F3DECB076C52072D63110 /* Design.swift in Sources */,
+				6E9A1A7EE125120C8BB019A0 /* GameController.swift in Sources */,
+				A18DA7DA727FD199A9ACC983 /* GameLogic.swift in Sources */,
+				C0F45911BC98CD602BF19753 /* HomeView.swift in Sources */,
+				DD86954DDF01270A20C93E14 /* HotTakeApp.swift in Sources */,
+				D96EEE22A91A475FA960FB45 /* Models.swift in Sources */,
+				8A4F0764E820EE7C9CBF59E7 /* OnboardingView.swift in Sources */,
+				B148EC234984374884D394E3 /* PaywallView.swift in Sources */,
+				0F564DAA358492623D157760 /* ProfilesView.swift in Sources */,
+				91110F6DC0D346741A5560F7 /* RevealView.swift in Sources */,
+				CF100DF00EDD8C02128DB94B /* RootView.swift in Sources */,
+				62E5B0B986A84365D77174A2 /* RoundView.swift in Sources */,
+				0A98B110DACA4042552387BF /* SettingsView.swift in Sources */,
+				AB9A398EA7BAFB6CF3576A4F /* SetupView.swift in Sources */,
+				401C9EBD777711FA9587DE22 /* Store.swift in Sources */,
+				FE51819BFBA610055F4EBACC /* SummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED489515028002F1EB433BC0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E58FA2F62401036B8C357E8 /* HotTakeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F1CA50703AAC63C6B0B73C7D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 598081997F312EBCBC3778E1 /* HotTake */;
+			targetProxy = BCBAB97C11D95C46864B9615 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09167D1B82E0742F4933E62C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		629CFB9517062440C965B5AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.hottake.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HotTake.app/HotTake";
+			};
+			name = Debug;
+		};
+		712BFBB1849D39797C1906FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B95F4795A9EA841812D73BFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HotTake/HotTake.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HotTake/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.hottake;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D7B468C20BC901AC5F8644D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.hottake.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HotTake.app/HotTake";
+			};
+			name = Release;
+		};
+		F556F34824940E2E4166F885 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HotTake/HotTake.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HotTake/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.hottake;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		30FAC62FB2259BE06AEBB2C6 /* Build configuration list for PBXNativeTarget "HotTake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F556F34824940E2E4166F885 /* Debug */,
+				B95F4795A9EA841812D73BFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E64AC417AE3D22C969E53ADA /* Build configuration list for PBXNativeTarget "HotTakeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				629CFB9517062440C965B5AE /* Debug */,
+				D7B468C20BC901AC5F8644D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF0F55A9D1D9082972F41F04 /* Build configuration list for PBXProject "HotTake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				712BFBB1849D39797C1906FD /* Debug */,
+				09167D1B82E0742F4933E62C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96ED3A3543985524C11D8A46 /* Project object */;
+}
